@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-commerce Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <h2>MyStore</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="#">Login</a></li>
+    </ul>
+</nav>
+
+<h1>Welcome to MyStore</h1>
+
+<p>Shop the best products at affordable prices.</p>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3>
+            <a href="product.html">Wireless Mouse</a></h3>
+        <p>Price: $20</p>
+        <button onclick="addToCart('Wireless Mouse',20)">
+    Add to Cart
+</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3><a href="keyboard.html">Keyboard</a></h3>
+        <p>Price: $35</p>
+        <button onclick="addToCart('Keyboard',35)">
+    Add to Cart
+</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Product">
+        <h3><a href="headphones.html">Headphones</a></h3>
+        <p>Price: $50</p>
+        <button onclick="addToCart('Headphones',50)">
+    Add to Cart
+</button>
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
