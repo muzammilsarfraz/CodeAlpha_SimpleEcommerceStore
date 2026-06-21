@@ -171,7 +171,7 @@ Run the frontend using **Live Server** in VS Code.
 
 * GitHub: https://github.com/muzammilsarfraz
 * LinkedIn: https://linkedin.com/in/muzammil-sarfraz-55800o0
-* Email: YOUR_EMAIL
+* Email: muzammilsarfraz558@gmail.com
 
 ---
 
