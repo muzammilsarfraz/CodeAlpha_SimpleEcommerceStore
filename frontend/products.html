@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - MyStore</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <a href="index.html">🛍 MyStore</a>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+
+        <li id="guest-links">
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </li>
+
+        <li id="user-links" style="display:none;">
+            <span id="welcome-user"></span>
+            <button onclick="logout()">Logout</button>
+        </li>
+    </ul>
+</nav>
+
+<h1>Our Products</h1>
+
+<div class="search-container">
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search products..."
+        onkeyup="searchProducts()"
+    >
+</div>
+
+<section class="products" id="products">
+    <!-- Products will load here -->
+</section>
+
+<script src="js/script.js"></script>
+
+<footer class="footer">
+
+    <h3>🛍 MyStore</h3>
+
+    <p>Your One-Stop Shop for Quality Products</p>
+
+    <div class="footer-contact">
+
+        <p>👨‍💻 <strong>Developer:</strong> Muhammad Muzammil Sarfraz</p>
+
+        <p>📧 <strong>Email:</strong> muzammilsarfraz558@gmail.com</p>
+
+        <p>📍 <strong>Location:</strong> Faisalabad, Pakistan</p>
+
+        <p>💻 <strong>GitHub:</strong> https://github.com/muzammilsarfraz</p>
+
+        <p>💼 <strong>LinkedIn:</strong> https://linkedin.com/in/muzammil-sarfraz-55800o0</p>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 MyStore. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

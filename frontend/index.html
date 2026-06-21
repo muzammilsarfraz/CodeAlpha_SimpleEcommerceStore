@@ -9,54 +9,83 @@
 </head>
 <body>
 
-<nav>
-    <h2>MyStore</h2>
+<nav class="navbar">
+    <div class="logo">
+        <a href="index.html">🛍 MyStore</a>
+    </div>
 
-    <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Products</a></li>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
         <li><a href="cart.html">Cart</a></li>
-        <li><a href="#">Login</a></li>
+
+        <li id="guest-links">
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </li>
+
+        <li id="user-links" style="display:none;">
+            <span id="welcome-user"></span>
+            <button onclick="logout()">Logout</button>
+        </li>
     </ul>
 </nav>
 
-<h1>Welcome to MyStore</h1>
+<section class="hero">
 
-<p>Shop the best products at affordable prices.</p>
+    <div class="hero-content">
 
-<section class="products">
+        <h1>Welcome to MyStore</h1>
 
-    <div class="product-card">
-        <img src="https://via.placeholder.com/200" alt="Product">
-        <h3>
-            <a href="product.html">Wireless Mouse</a></h3>
-        <p>Price: $20</p>
-        <button onclick="addToCart('Wireless Mouse',20)">
-    Add to Cart
-</button>
+        <p>
+            Discover amazing products at unbeatable prices.
+        </p>
+
+        <a href="products.html" class="shop-btn">
+            Shop Now
+        </a>
+
     </div>
 
-    <div class="product-card">
-        <img src="https://via.placeholder.com/200" alt="Product">
-        <h3><a href="keyboard.html">Keyboard</a></h3>
-        <p>Price: $35</p>
-        <button onclick="addToCart('Keyboard',35)">
-    Add to Cart
-</button>
-    </div>
+</section>
 
-    <div class="product-card">
-        <img src="https://via.placeholder.com/200" alt="Product">
-        <h3><a href="headphones.html">Headphones</a></h3>
-        <p>Price: $50</p>
-        <button onclick="addToCart('Headphones',50)">
-    Add to Cart
-</button>
+<section class="featured">
+
+    <h2>Featured Products</h2>
+
+    <div class="products" id="products">
+
     </div>
 
 </section>
 
 <script src="js/script.js"></script>
+
+<footer class="footer">
+
+    <h3>🛍 MyStore</h3>
+
+    <p>Your One-Stop Shop for Quality Products</p>
+
+    <div class="footer-contact">
+
+        <p>👨‍💻 <strong>Developer:</strong> Muhammad Muzammil Sarfraz</p>
+
+        <p>📧 <strong>Email:</strong> muzammilsarfraz558@gmail.com</p>
+
+        <p>📍 <strong>Location:</strong> Faisalabad, Pakistan</p>
+
+        <p>💻 <strong>GitHub:</strong> https://github.com/muzammilsarfraz</p>
+
+        <p>💼 <strong>LinkedIn:</strong> https://linkedin.com/in/muzammil-sarfraz-55800o0</p>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 MyStore. All Rights Reserved.
+    </p>
+
+</footer>
 
 </body>
 </html>
